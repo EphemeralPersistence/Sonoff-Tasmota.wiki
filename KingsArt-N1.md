@@ -9,8 +9,8 @@ This is a relatively cheap 'Premium' glass fronted touch panel.  This unit is in
 * blue status LED (micro controlled)
 * separate touch IC controlled switch status indicators (blue and red)
 * 2A mains relay.. tho the specs all state 2200W rating, I'm going to pull a base apart to see what relay is actually in there.
-![front](http://www.logicmetaworks.com/robin/GIT/sonoff-tasmota/images/img-module-front.jpeg)
-![rear](http://www.logicmetaworks.com/robin/GIT/sonoff-tasmota/images/img-module-rear.jpeg)
+![front](http://www.logicmetaworks.com/robin/GIT/sonoff-tasmota/images/img-module-front1.jpeg)
+![rear](http://www.logicmetaworks.com/robin/GIT/sonoff-tasmota/images/img-module-rear1.jpeg)
 
 This board has facility for the RF interface as well - different model.. not of interest tho.
 

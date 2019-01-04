@@ -16,9 +16,9 @@ Table Of Contents:
 
 # Device Features
 * ESP8285 micro
-* blue status LED (micro controlled)
-* separate touch IC controlled switch status indicators (blue and red)
-* **Confirmed 10A/250VAC mains relay** .. ~tho the specs all state 2200W rating, I'm going to pull a base apart to see what relay is actually in there.~  ... _I wouldn't push it tho._
+* Blue status LED (micro controlled)
+* Separate touch IC controlled switch status indicators (blue and red)
+* **Confirmed 10A/250VAC mains relay** .. ~tho the specs all state 2200W rating, I'm going to pull a base apart to see what relay is actually in there.~  ... _I wouldn't push it._
 
 ![front](http://www.logicmetaworks.com/robin/GIT/sonoff-tasmota/images/img-module.jpeg)
 -- Image: The 1 Gang Touch Panel, featuring the glass front (protective plastic film still on)

@@ -1,21 +1,48 @@
-# KingArt-N1
+# KingArt-N1 - Touch Light Light Switch
+
 This is a relatively cheap Premium glass fronted touch panel, looks clean and minimal when installed too.  
  
-![front](http://www.logicmetaworks.com/robin/GIT/sonoff-tasmota/images/img-module.jpeg)
+Table Of Contents:
+* [Device Features](#Device-Features)
+* * [Breakdown](#Breakdown)
+* * [Touch IC](#Touch-IC)
+* [Re-Programming](#Re-Programming)
+* * [Tools](#Tools)
+* * [Setup](#Setup)
+* * [Programming Mode](#Programming-Mode)
+* [Tweaks and Mods](#Tweaks-and-Mods)
 
+***
 
-### Features
+# Device Features
 * ESP8285 micro
 * blue status LED (micro controlled)
 * separate touch IC controlled switch status indicators (blue and red)
 * **Confirmed 10A/250VAC mains relay** .. ~tho the specs all state 2200W rating, I'm going to pull a base apart to see what relay is actually in there.~  ... _I wouldn't push it tho._
 
+![front](http://www.logicmetaworks.com/robin/GIT/sonoff-tasmota/images/img-module.jpeg)
+-- Image: The 1 Gang Touch Panel, featuring the glass front (protective plastic film still on)
+
+### Breakdown
+Whats in the package...  This looks like a reasonably simple setup.  
+
+Removing the front glass panel you have access to the main control PCB.  This holds the ESP8285 microcontroller and accompanying guff.  I've worked through mapping most of the pins of interest - notes are in the images below.
+
+The control board runs off a 5V fed from the Power-Relay board at the read of the unit - a 3v3 reg is the control board for all the logic.
+The back of the control board has the touch controller and the 8way header to the Power-Relay board.  
+There are only touch pads on the back of the control board as a means to interface with the microcontroller. **There is no SonOff type programming header arrangement.**, see [Re-Programming](#Re-Programming).
+
+* Control and Interface PCB
 ![front](http://www.logicmetaworks.com/robin/GIT/sonoff-tasmota/images/img-module-front1.jpeg)
 ![rear](http://www.logicmetaworks.com/robin/GIT/sonoff-tasmota/images/img-module-rear1.jpeg)
+
+The Power-Relay board is reasonably simple as well.  
+This board, being a 1-gang switch, only has a single relay - but the PCB is set out for 3 (again, see images for trace and pin notes ).
+
+* Power-Relay PCB
 ![base front](http://www.logicmetaworks.com/robin/GIT/sonoff-tasmota/images/img-powerRelay-front.jpeg)
 ![base rear](http://www.logicmetaworks.com/robin/GIT/sonoff-tasmota/images/img-powerRelay-rear.jpeg)
 
-This board has facility for the RF interface as well - different model.. not of interest tho.
 
 ### Touch IC
 This board uses an interesting capacitive touch control IC 
@@ -34,8 +61,54 @@ Something interesting, that this IC manages touch switching as well a red and bl
 The TW8001 is also linked to a red error indicator led that is co-located with EPS8285's blue status indicator.
 * if the touch is held for +30s the touch shows an error state (red LED) and resets - useful if you replace the front panel and it needs to recalibrate.
 
-# Reprogramming
-This should run with vanilla sonoff-tasmota, however I wanted more control over the status LED (specifically to be able to disable it) - leading onto this project!
+***
 
-# Mods
-Going to hav a close look at the relay circuit, may add a protection diode on relay, something like a 1N4001 (cheap,fast and simple :P) - extend the life of the device. 
+# Re-Programming
+This should run with vanilla sonoff-tasmota, however I wanted more control over the status LED (specifically to be able to disable it or control it better at least as the different board) - Hence, leading to this project!
+
+## Tools
+You shall need something in way of the following: (or whatever works for you, this is just my setup)
+* A USB-TTL adapter (TTL, 3V3.. something also with a 3V3 source)  
+![base rear](http://www.logicmetaworks.com/robin/GIT/sonoff-tasmota/images/img-usbttl.jpeg)
+* Some leads
+* A soldering iron (solder, bits.. etc) - I'm going to assume you know how/what to do with this.
+
+## Setup
+(This is my setup)
+USB-TTL  |  Lead   |  Board
+  3V3        Red       3v3
+  TXD        White     RX
+  RXD        Grey      TX
+  GND        Black     GND
+
+NNB : **DO NOT USE or CONNECT THE 5V**  ever..
+
+![base rear](http://www.logicmetaworks.com/robin/GIT/sonoff-tasmota/images/img-programming.jpeg)
+
+
+### Programming Mode
+Before you can program the board you **have to** start the ESP8285 micro in Programming Mode.
+This is important.
+
+Remember we soldered the blue lead to the board at (SW) - you will use this to force the micro to the required mode on startup.  (you can only do this on startup)
+
+Entering Programming Mode:
+* Remove power from the board
+* Short the blue lead (SW) to ground (use a ground pad on the board or on your programmer)
+  ![base rear](http://www.logicmetaworks.com/robin/GIT/sonoff-tasmota/images/img-programming-gnd.jpg)
+* NOW: Apply power.  You can remove the short to ground after a second or two.
+
+#### So, Are we in Programming Mode? ...
+
+* **Test Failed** - try again
+If the board has its factory firmware installed still it usually flashes the status LED on startup.. (ie: not in programming mode)
+
+* **Test Success**
+If you have successfully put the micro into programming mode the ONLY the _blue status illumination of the touch pad_ will be ON.  
+-> Now you can access and upload to the device using your preferred tool (Atom IDE, ESPtool, Arduino.. etc)
+
+***
+
+# Tweaks and Mods
+* Going to hav a close look at the relay circuit, may add a protection diode on relay, something like a 1N4001 (cheap,fast and simple :P) - extend the life of the device. 
+* If I get hold of 2 and 3 gang units I'll verify the mappings I'll add the bindings into the sonoff-tasmota software build.

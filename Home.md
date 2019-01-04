@@ -1,7 +1,7 @@
 Welcome to the EphemeralPersistence fork of the awesome [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) project.
 
 # Why
-This is a fork of the arendst/Sonoff-Tasmota that started off as an experiment in testing support for a KingArt-N1 touch panel (that required an app called EweLink to operate).  In the grand world of [IoT](https://en.wikipedia.org/wiki/Internet_of_things) (ofc where the 's' stands for Security, and the 'p' for Privacy... yeah novel concept in today's world...) - the fun begins with just wanting to use in a local network, I like to still be able to use a switch if the internet is down... thanks Alexa.
+This is a fork of the arendst/Sonoff-Tasmota that started off as an experiment in testing support for a KingArt-N1 (see my [notes on the model here](https://github.com/EphemeralPersistence/Sonoff-Tasmota/wiki/KingArt-N1). ) touch panel (that required an app called EweLink to operate).  In the grand world of [IoT](https://en.wikipedia.org/wiki/Internet_of_things) (ofc where the 's' stands for Security, and the 'p' for Privacy... yeah novel concept in today's world...) - the fun begins with just wanting to use in a local network, I like to still be able to use a switch if the internet is down... thanks Alexa.
 Hence 👍  sonoff-tasmota, OpenHab, RaspberryPi's, Mikrotiks, and all the awesome foundation work of the tech that underpins tech today, minus all the weird and invasive random internet tethers.
 
 ### History.. (ignore)

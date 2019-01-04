@@ -36,6 +36,11 @@ There are only touch pads on the back of the control board as a means to interfa
 ![front](http://www.logicmetaworks.com/robin/GIT/sonoff-tasmota/images/img-module-front1.jpeg)
 ![rear](http://www.logicmetaworks.com/robin/GIT/sonoff-tasmota/images/img-module-rear1.jpeg)
 
+* Some Application-Interesting Pin Allocations
+![Some Pin Allocation](http://www.logicmetaworks.com/robin/GIT/sonoff-tasmota/images/img-pinalloc.jpeg)
+
+
+
 The Power-Relay board is reasonably simple as well.  
 This board, being a 1-gang switch, only has a single relay - but the PCB is set out for 3 (again, see images for trace and pin notes ).
 

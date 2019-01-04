@@ -53,12 +53,15 @@ This board, being a 1-gang switch, only has a single relay - but the PCB is set 
 ### Capacitive Touch IC
 This board uses a dedicated capacitive touch control IC.
 
-Something interesting, that this IC manages touch switching as well a red and blue touch status LEDs 
-* blue : idle/off
-* red+blue  : active/on
+Something interesting, that this IC manages touch switching as well a red and blue touch status LEDs for each of the touch pads that it services as the buttons.
+The IC illuminates a diffuser block over a 'button', indicating:
+* Blue : when Idle - button state is 'OFF'
+* Red+Blue  : when Active - button state is 'ON'
 
-The TW8001 is also linked to a red error indicator led that is co-located with EPS8285's blue status indicator.
-* if the touch is held for +30s the touch shows an error state (red LED) and resets - useful if you replace the front panel and it needs to recalibrate.
+The TW8001 is also linked to a red error indicator led on the front of the Control Board - it is co-located above the EPS8285 microcontroller's Blue status indicator. 
+
+This appears to be used by the Touch IC to indicate its own state information
+* eg, if the touch is held for +30s the touch shows an error state (red LED) and resets - useful if you replace the front panel and it needs to recalibrate.
 
 With regard to interfacing with the microcontroller, this device seems function with GPIO-friendly pin state for the capacitive button state reporting.
 

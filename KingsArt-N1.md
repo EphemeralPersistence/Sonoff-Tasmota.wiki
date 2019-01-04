@@ -8,9 +8,12 @@ This is a relatively cheap 'Premium' glass fronted touch panel.  This unit is in
 * ESP8285 micro
 * blue status LED (micro controlled)
 * separate touch IC controlled switch status indicators (blue and red)
-* 2A mains relay.. tho the specs all state 2200W rating, I'm going to pull a base apart to see what relay is actually in there.
+* 2A mains relay.. ~tho the specs all state 2200W rating, I'm going to pull a base apart to see what relay is actually in there.~ **Confirmed 10A/250VAC**
+
 ![front](http://www.logicmetaworks.com/robin/GIT/sonoff-tasmota/images/img-module-front1.jpeg)
 ![rear](http://www.logicmetaworks.com/robin/GIT/sonoff-tasmota/images/img-module-rear1.jpeg)
+![base front](http://www.logicmetaworks.com/robin/GIT/sonoff-tasmota/images/img-powerRelay-front.jpeg)
+![base rear](http://www.logicmetaworks.com/robin/GIT/sonoff-tasmota/images/img-powerRelay-rear.jpeg)
 
 This board has facility for the RF interface as well - different model.. not of interest tho.
 
@@ -34,3 +37,5 @@ The TW8001 is also linked to a red error indicator led that is co-located with E
 # Reprogramming
 This should run with vanilla sonoff-tasmota, however I wanted more control over the status LED (specifically to be able to disable it) - leading onto this project!
 
+# Mods
+Going to hav a close look at the relay circuit, may add a protection diode on relay, something like a 1N4001 (cheap,fast and simple :P) - extend the life of the device. 

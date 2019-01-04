@@ -35,6 +35,7 @@ There are only touch pads on the back of the control board as a means to interfa
 * Control and Interface PCB
 ![front](http://www.logicmetaworks.com/robin/GIT/sonoff-tasmota/images/img-module-front1.jpeg)
 ![rear](http://www.logicmetaworks.com/robin/GIT/sonoff-tasmota/images/img-module-rear1.jpeg)
+_Sorry for the horrible pics.. will replace_
 
 * Some Application-Interesting Pin Allocations
 ![Some Pin Allocation](http://www.logicmetaworks.com/robin/GIT/sonoff-tasmota/images/img-pinalloc.jpeg)

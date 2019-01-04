@@ -1,5 +1,5 @@
 # KingArt-N1
-This is a relatively cheap Premium glass fronted touch panel, looks good when installed too.  
+This is a relatively cheap Premium glass fronted touch panel, looks clean and minimal when installed too.  
  
 ![front](http://www.logicmetaworks.com/robin/GIT/sonoff-tasmota/images/img-module.jpeg)
 

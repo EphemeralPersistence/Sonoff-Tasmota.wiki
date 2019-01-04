@@ -1,5 +1,5 @@
 # KingArt-N1
-This is a relatively cheap 'Premium' glass fronted touch panel.  This unit is interesting as it is one of the thinnest modules I've found, 35mm total (including the front panel!) - which means that it fits inside the 25mm depth UK fittings.  👍 
+This is a relatively cheap Premium glass fronted touch panel, looks good when installed too.  This unit is interesting as it is one of the thinnest modules I've found, 35mm total (including the front panel!) - which means that it fits inside the 25mm depth UK fittings.  👍 
  
 ![front](http://www.logicmetaworks.com/robin/GIT/sonoff-tasmota/images/img-module.jpeg)
 

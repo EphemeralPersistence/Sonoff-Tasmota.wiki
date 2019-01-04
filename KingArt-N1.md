@@ -5,7 +5,7 @@ This is a relatively cheap Premium glass fronted touch panel, looks clean and mi
 Table Of Contents:
 * [Device Features](#Device-Features)
 * * [Breakdown](#Breakdown)
-* * [Touch IC](#Touch-IC)
+* * [Capacitive Touch IC](#Capacitive-Touch-IC)
 * [Re-Programming](#Re-Programming)
 * * [Tools](#Tools)
 * * [Setup](#Setup)
@@ -50,15 +50,8 @@ This board, being a 1-gang switch, only has a single relay - but the PCB is set 
 ![base rear](http://www.logicmetaworks.com/robin/GIT/sonoff-tasmota/images/img-powerRelay-rear.jpeg)
 
 
-### Touch IC
-This board uses an interesting capacitive touch control IC 
-
-![front](http://www.logicmetaworks.com/robin/GIT/sonoff-tasmota/images/img-IC-TW8001-notes1.png)
-
-See : [TechWave - TW8001](https://translate.googleusercontent.com/translate_c?depth=1&hl=en&prev=search&rurl=translate.google.com&sl=zh-CN&sp=nmt4&u=http://www.techwaveltd.com.cn/content/%3F43.html&xid=17259,15700021,15700124,15700186,15700190,15700201,15700237,15700240,15700248&usg=ALkJrhjd4Qk_rQGiJLNJdAEqSnQL1YG0mA), 
-it does have much  (if any) in way of public datasheets.
-
-Luckily the IO for the device seems pretty generic for these devices.
+### Capacitive Touch IC
+This board uses a dedicated capacitive touch control IC.
 
 Something interesting, that this IC manages touch switching as well a red and blue touch status LEDs 
 * blue : idle/off
@@ -66,6 +59,14 @@ Something interesting, that this IC manages touch switching as well a red and bl
 
 The TW8001 is also linked to a red error indicator led that is co-located with EPS8285's blue status indicator.
 * if the touch is held for +30s the touch shows an error state (red LED) and resets - useful if you replace the front panel and it needs to recalibrate.
+
+With regard to interfacing with the microcontroller, this device seems function with GPIO-friendly pin state for the capacitive button state reporting.
+
+![front](http://www.logicmetaworks.com/robin/GIT/sonoff-tasmota/images/img-IC-TW8001-notes1.png)
+
+This was the only information I was able to find for this dvice : [TechWave - TW8001](https://translate.googleusercontent.com/translate_c?depth=1&hl=en&prev=search&rurl=translate.google.com&sl=zh-CN&sp=nmt4&u=http://www.techwaveltd.com.cn/content/%3F43.html&xid=17259,15700021,15700124,15700186,15700190,15700201,15700237,15700240,15700248&usg=ALkJrhjd4Qk_rQGiJLNJdAEqSnQL1YG0mA), 
+it does have much  (if any) in way of public datasheets.
+If anyone finds a datasheet I would love to have a copy!
 
 ***
 

@@ -8,7 +8,7 @@ This is a relatively cheap Premium glass fronted touch panel, looks good when in
 * ESP8285 micro
 * blue status LED (micro controlled)
 * separate touch IC controlled switch status indicators (blue and red)
-* 2A mains relay.. ~tho the specs all state 2200W rating, I'm going to pull a base apart to see what relay is actually in there.~ **Confirmed 10A/250VAC**
+* 2A mains relay.. ~tho the specs all state 2200W rating, I'm going to pull a base apart to see what relay is actually in there.~ **Confirmed 10A/250VAC relay** ... _I wouldn't push it tho._
 
 ![front](http://www.logicmetaworks.com/robin/GIT/sonoff-tasmota/images/img-module-front1.jpeg)
 ![rear](http://www.logicmetaworks.com/robin/GIT/sonoff-tasmota/images/img-module-rear1.jpeg)

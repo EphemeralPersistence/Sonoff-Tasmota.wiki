@@ -23,5 +23,6 @@ Notes:
 * 2 x USB power out - checking soldering here, there's what looks like a solder bridge between port1 Gnd<-->DataLine - very odd.. or just bad workmanship
 * There is a fuse for the digital control board.. which is nice to know
 
+![](http://www.logicmetaworks.com/robin/GIT/sonoff-tasmota/images/img-wall-socket-pins.jpg)
 
-So far all the basics check out..  next is to solder up and attempt some control.
+So far all the basics check out..  next is to solder up and attempt some hacking.

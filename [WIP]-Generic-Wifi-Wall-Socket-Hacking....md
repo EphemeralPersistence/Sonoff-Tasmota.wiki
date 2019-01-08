@@ -21,3 +21,7 @@ Notes:
 * Relay status LEDs appear to be linked to the IO switched drain for the relays, so there is a 'hard' indicator for the socket.
 * Fitted with 15A 250VAC relays
 * 2 x USB power out - checking soldering here, there's what looks like a solder bridge between port1 Gnd<-->DataLine - very odd.. or just bad workmanship
+* There is a fuse for the digital control board.. which is nice to know
+
+
+So far all the basics check out..  next is to solder up and attempt some control.

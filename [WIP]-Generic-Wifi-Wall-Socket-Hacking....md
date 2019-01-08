@@ -25,4 +25,5 @@ Notes:
 
 ![](http://www.logicmetaworks.com/robin/GIT/sonoff-tasmota/images/img-wall-socket-pins.jpg)
 
+# Programming
 So far all the basics check out..  next is to solder up and attempt some hacking.
